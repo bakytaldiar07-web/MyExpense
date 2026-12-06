@@ -54,4 +54,6 @@ The tests use temporary databases and cover exact money parsing, monthly history
 
 ## Week 13 presentation
 
-See `MyExpense_Presentation.pptx` for the project purpose, implemented features, planned improvements, stored data and repository link.
+The project presentation covers the application purpose, implemented features, planned improvements, stored data and repository link.
+
+A PowerPoint copy is included in the project submission package.
